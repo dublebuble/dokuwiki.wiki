@@ -1,0 +1,4 @@
+Welcome to the dokuwiki wiki!
+
+https://github.com/splitbrain/dokuwiki/**labels/Feature** star ⭐
+[https://github.com/splitbrain/dokuwiki/labels/Feature](#)
