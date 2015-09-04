@@ -1,8 +1,7 @@
 # .../labels/Feature 
 
+<p> 💡 **Remember** <\p> 
+<p> https://github .com/splitbrain/dokuwiki/**labels/Feature** ⭐ <\p>
+<p> → [https://github.com/splitbrain/dokuwiki/labels/Feature](#)<\p>
 
- 💡 **Remember** <\p> 
-https://github .com/splitbrain/dokuwiki/**labels/Feature** ⭐ <\p>
- → [https://github.com/splitbrain/dokuwiki/labels/Feature](#)
-
-``
+`🅱 2⃣`
